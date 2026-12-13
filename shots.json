@@ -1,0 +1,6 @@
+{
+  "title": "Title screen, the spec sheet: 28 cards, 12 enemies, 12 relics, 6 events, 3 acts and a boss.",
+  "combat": "Act 1 combat mid-fight: a hand of five cards, energy, enemy intents, HP and block, the combat log.",
+  "map": "The spire map after two fights: visited path, glowing next nodes, legend and deck list.",
+  "reward": "Spoils of battle: gold, a relic, and three cards to choose from."
+}
