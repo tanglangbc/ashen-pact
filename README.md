@@ -98,3 +98,5 @@ Bug reports, balance feedback and pull requests are welcome. See [CONTRIBUTING.m
 ## License
 
 [MIT](LICENSE) © 2026 tanglangbc
+
+SPDX-License-Identifier: MIT
